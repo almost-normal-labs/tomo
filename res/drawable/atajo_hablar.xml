@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+ <item android:drawable="@drawable/atajo_fondo"/>
+ <item android:drawable="@drawable/ic_mic" android:gravity="center" android:width="24dp" android:height="24dp"/>
+</layer-list>

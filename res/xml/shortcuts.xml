@@ -1,0 +1,14 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+ <shortcut android:shortcutId="hablar" android:enabled="true" android:icon="@drawable/atajo_hablar"
+  android:shortcutShortLabel="@string/atajo_hablar" android:shortcutLongLabel="@string/atajo_hablar_largo">
+  <intent android:action="android.intent.action.VIEW" android:targetPackage="mx.local.lupa" android:targetClass="mx.local.lupa.Panel">
+   <extra android:name="atajo" android:value="hablar"/>
+  </intent>
+ </shortcut>
+ <shortcut android:shortcutId="escribir" android:enabled="true" android:icon="@drawable/atajo_escribir"
+  android:shortcutShortLabel="@string/atajo_escribir" android:shortcutLongLabel="@string/atajo_escribir_largo">
+  <intent android:action="android.intent.action.VIEW" android:targetPackage="mx.local.lupa" android:targetClass="mx.local.lupa.Panel">
+   <extra android:name="atajo" android:value="escribir"/>
+  </intent>
+ </shortcut>
+</shortcuts>

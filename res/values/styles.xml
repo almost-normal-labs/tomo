@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+ <!-- Hoja de tomo.: ventana transparente; el velo, la hoja y su animación los dibuja Panel. -->
+ <style name="Hoja" parent="@android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:windowIsTranslucent">true</item>
+  <item name="android:windowBackground">@android:color/transparent</item>
+  <item name="android:windowAnimationStyle">@null</item>
+  <item name="android:colorAccent">#C23B22</item>
+  <item name="android:colorControlActivated">#C23B22</item>
+  <item name="android:textColorHighlight">#66D9472C</item>
+  <item name="android:statusBarColor">@android:color/transparent</item>
+  <item name="android:navigationBarColor">@android:color/transparent</item>
+ </style>
+ <!-- Ventana de un píxel para dictar desde la burbuja: sin fondo, sin animación. -->
+ <style name="Escucha" parent="@android:style/Theme.Material.NoActionBar">
+  <item name="android:windowIsTranslucent">true</item>
+  <item name="android:windowBackground">@android:color/transparent</item>
+  <item name="android:windowAnimationStyle">@null</item>
+  <item name="android:windowNoDisplay">false</item>
+  <item name="android:backgroundDimEnabled">false</item>
+ </style>
+</resources>

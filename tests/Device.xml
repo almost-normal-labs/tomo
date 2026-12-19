@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="mx.local.lupa.tests">
+ <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="35"/>
+ <instrumentation android:name="mx.local.lupa.DeviceTest" android:targetPackage="mx.local.lupa"/>
+ <application android:hasCode="true" android:allowBackup="false"/>
+</manifest>

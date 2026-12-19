@@ -1,0 +1,7 @@
+<resources>
+ <string name="atajo_hablar">Hablar</string>
+ <string name="atajo_hablar_largo">Hablar con tomo.</string>
+ <string name="atajo_escribir">Escribir</string>
+ <string name="atajo_escribir_largo">Escribirle a tomo.</string>
+ <string name="widget_desc">Pídele algo a tomo. desde la pantalla de inicio</string>
+</resources>

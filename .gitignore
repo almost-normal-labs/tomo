@@ -1,0 +1,15 @@
+*.apk
+*.gguf
+*.onnx
+*.p12
+*.dpapi
+*.o
+*.so
+*.jar
+*.class
+*.log
+*.part
+build/
+out/
+.DS_Store
+Thumbs.db
